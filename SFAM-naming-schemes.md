@@ -23,9 +23,9 @@
 5.	check GO terms and enzymes tabs to get an idea of what functions the proteins have overall and then keep that in mind when reading the papers 
 * also check FunFam when available
 
-6.     check Pfam and InterPro  to write the descriptions
+6. check Pfam and InterPro  to write the descriptions
 
-7.	check PDBs and access the papers that describe a certain protein/domain/motif etc
+7. check PDBs and access the papers that describe a certain protein/domain/motif etc
 
 * find the figures and confirm the where the representative domain is, what it does, what name it has (if suggested by the authors of the paper)
 
